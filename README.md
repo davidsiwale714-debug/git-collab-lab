@@ -9,3 +9,10 @@
 ## Об авторе
 
 Сивале Ч., студент группы МКН-123.
+
+## Установка
+
+```bash
+git clone https://github.com/davidsiwale714-debug/git-collab-lab.git
+cd git-collab-lab
+```
